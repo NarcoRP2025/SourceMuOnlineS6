@@ -1,0 +1,45 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(524,5): warning MSB8004: El directorio Output no termina con una barra diagonal final. Esta instancia de compilación agregará la barra diagonal porque es necesaria para que se pueda evaluar correctamente el directorio Output.
+  stdafx.cpp
+  CCRC32.Cpp
+  CustomBuffIcon.cpp
+  CustomCloak.cpp
+  CustomCommandInfo.cpp
+  CustomCrossBow.cpp
+  CustomEarthQuakeSkill.cpp
+  CustomEffectDynamic.cpp
+  CustomEventTimeText.cpp
+  CustomFlag.cpp
+  CustomFog.cpp
+  CustomGloves.cpp
+  CustomItem.cpp
+  CustomItemPosition.cpp
+  CustomJewel.cpp
+  CustomMap.cpp
+  CustomMessage.cpp
+  CustomModelEffect.cpp
+  CustomMonster.cpp
+  CustomMonsterEffect.cpp
+  CustomMonsterGlow.cpp
+  Compilando...
+  CustomNpcName.cpp
+  CustomPet.cpp
+  CustomPetEffect.cpp
+  CustomPetEffectDynamic.cpp
+  CustomPetGlow.cpp
+  CustomRemoveExcGlow.cpp
+  CustomServerInfo.cpp
+  CustomWing.cpp
+  CustomWIngEffect.cpp
+  EventEntryLevel.cpp
+  GetMainInfo.cpp
+  ItemManager.cpp
+  ItemPrice.cpp
+  ItemToolTip.cpp
+  MemScript.cpp
+  RuneEffect.cpp
+  SmokeEffect.cpp
+  Generando código
+  Previous IPDB was built with incompatible compiler, fall back to full compilation.
+  All 724 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Generación de código finalizada
+  GetMainInfo.vcxproj -> C:\Users\NarcoRP\Desktop\SSS\GetMainInfo\Release\GetMainInfo.exe

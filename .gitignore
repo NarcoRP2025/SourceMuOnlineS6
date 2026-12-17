@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+**/.vs/
+*.ipch
+*.pch
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+
+# Compilación
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ipch/
+
+# Temporales
+*.tmp
+*.log
+*.cache
+*.user
+*.suo
+*.opendb
+*.sdf

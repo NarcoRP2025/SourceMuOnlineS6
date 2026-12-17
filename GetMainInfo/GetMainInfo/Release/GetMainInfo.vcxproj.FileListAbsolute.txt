@@ -1,0 +1,2 @@
+C:\MuServer_S6.3    4.3Final\SOURCE 4.3\GetMainInfo\GetMainInfo\Release\GetMainInfo.exe
+C:\Users\NarcoRP\Desktop\SSS\GetMainInfo\GetMainInfo\Release\GetMainInfo.exe

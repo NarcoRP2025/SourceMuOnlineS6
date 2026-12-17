@@ -1,0 +1,36 @@
+﻿  ArcaBattle.cpp
+  Attack.cpp
+  BattleSoccerManager.cpp
+  CastleSiege.cpp
+  CastleSiegeSync.cpp
+  ChaosCastle.cpp
+  CommandManager.cpp
+  CustomArena.cpp
+  CustomBonusPoint.cpp
+  CustomVongQuay.cpp
+  DarkSpirit.cpp
+  DSProtocol.cpp
+  Duel.cpp
+  ESProtocol.cpp
+  EventGvG.cpp
+  EventTvT.cpp
+  Guild.cpp
+  GuildClass.cpp
+  GuildMatching.cpp
+  HackPacketCheck.cpp
+  Compilando...
+  IllusionTemple.cpp
+  LifeStone.cpp
+  Mercenary.cpp
+  ObjectManager.cpp
+  Protocol.cpp
+  SPK_NewXShop.cpp
+  User.cpp
+  Viewport.cpp
+  Warehouse.cpp
+  Generando código
+  2 of 16275 functions (<0.1%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    244 functions had inline decision re-evaluated but remain unchanged
+  Generación de código finalizada
+  GameServer.vcxproj -> C:\Users\NarcoRP\Desktop\SSS\GameServer\Release\GameServer_EX603\GameServer.exe

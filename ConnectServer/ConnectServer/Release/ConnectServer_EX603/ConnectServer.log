@@ -1,0 +1,6 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(524,5): warning MSB8004: El directorio Output no termina con una barra diagonal final. Esta instancia de compilación agregará la barra diagonal porque es necesaria para que se pueda evaluar correctamente el directorio Output.
+  Generando código
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+  All 637 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Generación de código finalizada
+  ConnectServer.vcxproj -> C:\Users\NarcoRP\Desktop\SSS\ConnectServer\Release\ConnectServer.exe
